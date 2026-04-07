@@ -1,11 +1,12 @@
-# Bookstore Backend and Flutter Frontend Starter Code
+# Bookstore Mobile Application
 
 ## Introduction
-This framework provides a complete full-stack application for a digital bookstore, featuring a Spring Boot REST API backend and a React (Vite) frontend. It includes all the necessary code to manage an inventory of books and magazines, as well as a shopping cart experience. The backend is secured using JSON Web Tokens (JWT) for authentication and authorization. The frontend is built with Flutter, allowing for a responsive and modern user interface.
+This framework provides a complete full-stack application for a digital bookstore, featuring a Spring Boot REST API backend and a Flutter frontend. It includes all the necessary code to manage an inventory of books, magazines, and audiobooks, as well as a shopping cart experience. The backend is secured using JSON Web Tokens (JWT) for authentication and authorization. The frontend is built with Flutter, allowing for a responsive and modern user interface.
 
 ## Local Development: Running the Application
-Backend: Spring Boot REST API -> Open IDE run the `Application` class
-Frontend: Flutter -> Open Android Studio, open the `frontend` folder as a separate project, and run the Flutter app on an emulator or physical device.
+- Backend: Spring Boot REST API -> Open IDE run the `Application` class
+- Frontend: Flutter -> Open Android Studio, open the `frontend` folder as a separate project, and run the Flutter app on an emulator or physical device.
+  - If not using an emulator, make sure to update the base URL `_baseUrl` in the `mobile\lib\services\api_service.dart`
 
 ## Test accounts
 - Admin: `admin` / `admin`
